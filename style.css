@@ -1,0 +1,209 @@
+.dasboard-mendaftar-akun,
+.dasboard-mendaftar-akun * {
+  box-sizing: border-box;
+}
+.dasboard-mendaftar-akun {
+  background: #2148c0;
+  height: 720px;
+  position: relative;
+  overflow: hidden;
+}
+.bg {
+  width: 864px;
+  height: 1499.5px;
+  position: absolute;
+  left: -362px;
+  top: -1px;
+  overflow: visible;
+}
+.at-sign {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 557px;
+  top: 323px;
+  object-fit: cover;
+}
+.username {
+  position: absolute;
+  inset: 0;
+}
+.rectangle {
+  border-radius: 4px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  width: 300px;
+  height: 45px;
+  position: absolute;
+  left: 545px;
+  top: 310px;
+}
+.email {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Montserrat-Light", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 300;
+  text-transform: uppercase;
+  position: absolute;
+  left: 630px;
+  top: 323px;
+}
+.rectangle2 {
+  border-radius: 4px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  width: 300px;
+  height: 45px;
+  position: absolute;
+  left: 545px;
+  top: 378px;
+}
+.username2 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Montserrat-Light", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 300;
+  text-transform: uppercase;
+  position: absolute;
+  left: 610px;
+  top: 391px;
+}
+.user {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 557px;
+  top: 391px;
+  overflow: visible;
+}
+.password {
+  position: absolute;
+  inset: 0;
+}
+.rectangle3 {
+  border-radius: 4px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  width: 300px;
+  height: 45px;
+  position: absolute;
+  left: 542px;
+  top: 439px;
+}
+.password2 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Montserrat-Light", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 300;
+  text-transform: uppercase;
+  position: absolute;
+  left: 607px;
+  top: 452px;
+}
+.lock {
+  width: 1.56%;
+  height: 2.78%;
+  position: absolute;
+  right: 59.76%;
+  left: 38.68%;
+  bottom: 34.44%;
+  top: 62.78%;
+  overflow: visible;
+}
+.rectangle4 {
+  border-radius: 4px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  width: 300px;
+  height: 45px;
+  position: absolute;
+  left: 542px;
+  top: 510px;
+}
+.password3 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Montserrat-Light", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 300;
+  text-transform: uppercase;
+  position: absolute;
+  left: 607px;
+  top: 523px;
+}
+.lock2 {
+  width: 1.56%;
+  height: 2.78%;
+  position: absolute;
+  right: 59.76%;
+  left: 38.68%;
+  bottom: 24.58%;
+  top: 72.64%;
+  overflow: visible;
+}
+.login-btn {
+  position: absolute;
+  inset: 0;
+}
+.rectangle5 {
+  background: #ffffff;
+  border-radius: 4px;
+  width: 300px;
+  height: 45px;
+  position: absolute;
+  left: 542px;
+  top: 581px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.3);
+}
+.daftar {
+  color: #2148c0;
+  text-align: center;
+  font-family: "Montserrat-SemiBold", sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  position: absolute;
+  left: 672px;
+  top: 594px;
+}
+.png-transparent-bodybuilding-bodybuilding-food-superhero-claw-1 {
+  width: 221.24px;
+  height: 202px;
+  position: absolute;
+  left: 600px;
+  top: 85px;
+  aspect-ratio: 221.24/202;
+}
+.g-1 {
+  height: auto;
+  position: absolute;
+  left: 571px;
+  top: -23px;
+  overflow: visible;
+}
+.layer-2 {
+  position: absolute;
+  inset: 0;
+}
+.image-1 {
+  width: 14.71%;
+  height: 20.06%;
+  position: absolute;
+  right: 25.47%;
+  left: 59.82%;
+  bottom: 103.2%;
+  top: -23.26%;
+  object-fit: cover;
+}
