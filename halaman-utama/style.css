@@ -1,0 +1,249 @@
+.home,
+.home * {
+  box-sizing: border-box;
+}
+.home {
+  background: #ffffff;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 4px;
+  height: 832px;
+  position: relative;
+  overflow: hidden;
+}
+.noisy-background {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: luminosity;
+}
+.grain-texture {
+  width: 101.48%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: -1.48%;
+  bottom: 0%;
+  top: 0%;
+  mix-blend-mode: soft-light;
+  object-fit: cover;
+}
+.grain-texture2 {
+  width: 101.48%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: -1.48%;
+  bottom: -100%;
+  top: 100%;
+  mix-blend-mode: soft-light;
+  object-fit: cover;
+}
+.group-3 {
+  position: absolute;
+  inset: 0;
+}
+.beranda {
+  color: #000000;
+  text-align: left;
+  font-family: "B612Mono-Regular", sans-serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 400;
+  position: absolute;
+  left: 99px;
+  top: 61px;
+  width: 91px;
+}
+.collections {
+  color: #000000;
+  text-align: left;
+  font-family: "B612Mono-Regular", sans-serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 400;
+  position: absolute;
+  left: 212px;
+  top: 61px;
+}
+.new {
+  color: #000000;
+  text-align: left;
+  font-family: "B612Mono-Regular", sans-serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 400;
+  position: absolute;
+  left: 409px;
+  top: 58px;
+}
+.group-6 {
+  position: absolute;
+  inset: 0;
+}
+.ellipse-1 {
+  background: #000000;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 1327.26px;
+  top: 50px;
+}
+.group-10 {
+  width: 0.94%;
+  height: 1.55%;
+  position: absolute;
+  right: 5.39%;
+  left: 93.67%;
+  bottom: 90.16%;
+  top: 8.29%;
+  overflow: visible;
+}
+.group-1414 {
+  position: absolute;
+  inset: 0;
+}
+.group-8 {
+  width: 50px;
+  height: 50px;
+  position: static;
+}
+.ellipse-12 {
+  background: #000000;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 1035px;
+  top: 54px;
+}
+.group-9 {
+  width: 1.69%;
+  height: 2.58%;
+  position: absolute;
+  right: 25.53%;
+  left: 72.78%;
+  bottom: 89.25%;
+  top: 8.17%;
+  overflow: visible;
+}
+.rectangle-1 {
+  background: #000000;
+  border-radius: 22px;
+  width: 98px;
+  height: 50px;
+  position: absolute;
+  left: 1137px;
+  top: 50px;
+}
+.cart {
+  color: #ffffff;
+  text-align: left;
+  font-family: "BeatriceDeckTrial-Medium", sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  position: absolute;
+  left: 1170px;
+  top: 66px;
+}
+.group-1415 {
+  position: absolute;
+  inset: 0;
+}
+.group-44 {
+  width: 367px;
+  height: 50px;
+  position: static;
+}
+.rectangle-15 {
+  background: #d9d9d9;
+  border-radius: 2px;
+  width: 367px;
+  height: 50px;
+  position: absolute;
+  left: 533px;
+  top: 61px;
+}
+.group-4 {
+  width: 1.12%;
+  height: 1.72%;
+  position: absolute;
+  right: 60.13%;
+  left: 38.75%;
+  bottom: 88.78%;
+  top: 9.5%;
+  overflow: visible;
+}
+.search {
+  color: rgba(0, 0, 0, 0.66);
+  text-align: left;
+  font-family: "BeatriceDeckTrial-Regular", sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 400;
+  position: absolute;
+  left: 803px;
+  top: 75px;
+}
+.group-36 {
+  width: 2.03%;
+  height: 1.92%;
+  position: absolute;
+  right: 93.91%;
+  left: 4.06%;
+  bottom: 90.63%;
+  top: 7.45%;
+  overflow: visible;
+}
+.image-8 {
+  width: 222.04px;
+  height: 272.9px;
+  position: absolute;
+  left: 219px;
+  top: 143px;
+  object-fit: cover;
+}
+.image-9 {
+  width: 222.04px;
+  height: 272.9px;
+  position: absolute;
+  left: 533px;
+  top: 143px;
+  object-fit: cover;
+}
+.image-10 {
+  width: 222.04px;
+  height: 272.9px;
+  position: absolute;
+  left: 818px;
+  top: 143px;
+  object-fit: cover;
+}
+.image-7 {
+  width: 210px;
+  height: 281px;
+  position: absolute;
+  left: 199px;
+  top: 479px;
+  object-fit: cover;
+  aspect-ratio: 210/281;
+}
+.image-6 {
+  width: 210px;
+  height: 281px;
+  position: absolute;
+  left: 530px;
+  top: 479px;
+  object-fit: cover;
+  aspect-ratio: 210/281;
+}
+.image-5 {
+  width: 210px;
+  height: 281px;
+  position: absolute;
+  left: 825px;
+  top: 479px;
+  object-fit: cover;
+  aspect-ratio: 210/281;
+}
