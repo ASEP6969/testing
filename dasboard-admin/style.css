@@ -1,0 +1,1422 @@
+.status-pesanan,
+.status-pesanan * {
+  box-sizing: border-box;
+}
+.status-pesanan {
+  background: #ffffff;
+  height: 1070px;
+  position: relative;
+  overflow: hidden;
+}
+.main-bg-color {
+  width: 83.4%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 16.6%;
+  bottom: 0%;
+  top: 0%;
+}
+.main-bg {
+  background: #f5f6fa;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.showing-1-09-of-78 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.6;
+  position: absolute;
+  right: 73.54%;
+  left: 18.68%;
+  width: 7.78%;
+  top: calc(50% - -485px);
+}
+.indicator {
+  position: absolute;
+  inset: 0;
+}
+.bg {
+  background: #fafbfd;
+  border-radius: 8px;
+  border-style: solid;
+  border-color: #d5d5d5;
+  border-width: 0.6px;
+  width: 5.97%;
+  height: 2.8%;
+  position: absolute;
+  right: 2.08%;
+  left: 91.94%;
+  bottom: 2.43%;
+  top: 94.77%;
+}
+.ic-keyboard-arrow-left-24-px {
+  opacity: 0.6;
+  width: 1.67%;
+  height: 2.15%;
+  position: absolute;
+  right: 5.69%;
+  left: 92.64%;
+  bottom: 2.76%;
+  top: 95.09%;
+  overflow: visible;
+}
+.ic-keyboard-arrow-left-24-px2 {
+  opacity: 0.9;
+  width: 1.67%;
+  height: 2.15%;
+  position: absolute;
+  right: 1.04%;
+  left: 97.29%;
+  bottom: 2.76%;
+  top: 95.09%;
+  overflow: visible;
+}
+.line {
+  opacity: 0.7;
+  width: 0.07%;
+  height: 2.8%;
+  position: absolute;
+  right: 5%;
+  left: 94.93%;
+  bottom: 2.43%;
+  top: 94.77%;
+  overflow: visible;
+}
+.order-list {
+  position: absolute;
+  inset: 0;
+}
+.bg2 {
+  background: #ffffff;
+  border-radius: 14px;
+  border-style: solid;
+  border-color: #b9b9b9;
+  border-width: 0.3px;
+  width: 79.79%;
+  height: 34.44%;
+  position: absolute;
+  right: 1.53%;
+  left: 18.68%;
+  bottom: 40.75%;
+  top: 24.81%;
+  box-shadow: 6px 6px 54px 0px rgba(0, 0, 0, 0.03);
+}
+._1 {
+  width: 1149px;
+  height: 42.81px;
+  position: static;
+}
+.label-completed {
+  width: 6.5%;
+  height: 2.08%;
+  position: absolute;
+  right: 5.44%;
+  left: 88.05%;
+  bottom: 67.91%;
+  top: 30.01%;
+}
+.label-completed2 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle {
+  background: #00b69b;
+  border-radius: 4.5px;
+  opacity: 0.2;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.completed {
+  color: #00b69b;
+  text-align: left;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  right: 17.66%;
+  left: 17.2%;
+  width: 65.13%;
+  top: 50%;
+  translate: 0 -50%;
+}
+._00001 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 76.14%;
+  left: 20.92%;
+  width: 2.94%;
+  top: calc(50% - 210.61px);
+  height: 15.64px;
+}
+.line-2 {
+  opacity: 0.6;
+  width: 79.79%;
+  height: 0.08%;
+  position: absolute;
+  right: 1.53%;
+  left: 18.68%;
+  bottom: 65.99%;
+  top: 33.93%;
+  overflow: visible;
+}
+.christine-brooks {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 61.67%;
+  left: 30.99%;
+  width: 7.34%;
+  top: calc(50% - 210.61px);
+  height: 15.64px;
+}
+._089-kutch-green-apt {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 43.21%;
+  left: 45.11%;
+  width: 11.68%;
+  top: calc(50% - 210.61px);
+  height: 15.64px;
+}
+._04-sep-2019 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 31.67%;
+  left: 62.53%;
+  width: 5.8%;
+  top: calc(50% - 210.61px);
+  height: 15.64px;
+}
+.electric {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 15.79%;
+  left: 76.09%;
+  width: 8.11%;
+  top: calc(50% - 210.36px);
+  height: 15.91px;
+}
+._2 {
+  width: 1149px;
+  height: 42.81px;
+  position: static;
+}
+.label-processing {
+  width: 6.5%;
+  height: 2.08%;
+  position: absolute;
+  right: 5.44%;
+  left: 88.05%;
+  bottom: 62.07%;
+  top: 35.86%;
+}
+.label-processing2 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle2 {
+  background: #6226ef;
+  border-radius: 4.5px;
+  opacity: 0.2;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.processing {
+  color: #6226ef;
+  text-align: center;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  right: 17.66%;
+  left: 17.2%;
+  width: 65.13%;
+  top: 50%;
+  translate: 0 -50%;
+}
+._00002 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 76.14%;
+  left: 20.92%;
+  width: 2.94%;
+  top: calc(50% - 148.03px);
+  height: 15.64px;
+}
+.line-22 {
+  opacity: 0.6;
+  width: 79.79%;
+  height: 0.08%;
+  position: absolute;
+  right: 1.53%;
+  left: 18.68%;
+  bottom: 60.14%;
+  top: 39.78%;
+  overflow: visible;
+}
+.rosie-pearson {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 62.65%;
+  left: 30.99%;
+  width: 6.36%;
+  top: calc(50% - 148.03px);
+  height: 15.64px;
+}
+._979-immanuel-ferry-s {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 41.39%;
+  left: 45.11%;
+  width: 13.5%;
+  top: calc(50% - 148.03px);
+  height: 15.64px;
+}
+._28-may-2019 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 31.53%;
+  left: 62.53%;
+  width: 5.94%;
+  top: calc(50% - 148.03px);
+  height: 15.64px;
+}
+.book {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 16.91%;
+  left: 76.09%;
+  width: 6.99%;
+  top: calc(50% - 147.79px);
+  height: 15.91px;
+}
+._3 {
+  width: 1149px;
+  height: 42.81px;
+  position: static;
+}
+.label-rejected {
+  width: 6.5%;
+  height: 2.08%;
+  position: absolute;
+  right: 5.44%;
+  left: 88.05%;
+  bottom: 56.22%;
+  top: 41.7%;
+}
+.label-rejected2 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle3 {
+  background: #ef3826;
+  border-radius: 4.5px;
+  opacity: 0.2;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.rejected {
+  color: #ef3826;
+  text-align: center;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  right: 22.95%;
+  left: 24.73%;
+  width: 52.32%;
+  top: 50%;
+  translate: 0 -50%;
+}
+._00003 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 76.14%;
+  left: 20.92%;
+  width: 2.94%;
+  top: calc(50% - 85.46px);
+  height: 15.64px;
+}
+.line-23 {
+  opacity: 0.6;
+  width: 79.79%;
+  height: 0.08%;
+  position: absolute;
+  right: 1.53%;
+  left: 18.68%;
+  bottom: 54.29%;
+  top: 45.63%;
+  overflow: visible;
+}
+.darrell-caldwell {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 61.95%;
+  left: 30.99%;
+  width: 7.06%;
+  top: calc(50% - 85.46px);
+  height: 15.64px;
+}
+._8587-frida-ports {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 42.58%;
+  left: 45.11%;
+  width: 12.31%;
+  top: calc(50% - 85.21px);
+  height: 15.91px;
+}
+._23-nov-2019 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 31.6%;
+  left: 62.53%;
+  width: 5.87%;
+  top: calc(50% - 85.46px);
+  height: 15.64px;
+}
+.medicine {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 17.33%;
+  left: 76.09%;
+  width: 6.57%;
+  top: calc(50% - 85.21px);
+  height: 15.91px;
+}
+._4 {
+  width: 1149px;
+  height: 42.81px;
+  position: static;
+}
+.label-completed3 {
+  width: 6.5%;
+  height: 2.08%;
+  position: absolute;
+  right: 5.44%;
+  left: 88.05%;
+  bottom: 50.37%;
+  top: 47.55%;
+}
+._00004 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 76.14%;
+  left: 20.92%;
+  width: 2.94%;
+  top: calc(50% - 22.89px);
+  height: 15.64px;
+}
+.line-24 {
+  opacity: 0.6;
+  width: 79.79%;
+  height: 0.08%;
+  position: absolute;
+  right: 1.53%;
+  left: 18.68%;
+  bottom: 48.45%;
+  top: 51.48%;
+  overflow: visible;
+}
+.gilbert-johnston {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 61.74%;
+  left: 30.99%;
+  width: 7.27%;
+  top: calc(50% - 22.89px);
+  height: 15.64px;
+}
+._768-destiny-lake-sui {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 40.34%;
+  left: 45.11%;
+  width: 14.55%;
+  top: calc(50% - 22.36px);
+  height: 15.59px;
+}
+._05-feb-2019 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 31.74%;
+  left: 62.53%;
+  width: 5.73%;
+  top: calc(50% - 22.89px);
+  height: 15.64px;
+}
+.mobile {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 16.91%;
+  left: 76.09%;
+  width: 6.99%;
+  top: calc(50% - 22.64px);
+  height: 15.91px;
+}
+._5 {
+  width: 1149px;
+  height: 42.81px;
+  position: static;
+}
+.label-processing3 {
+  width: 6.5%;
+  height: 2.08%;
+  position: absolute;
+  right: 5.44%;
+  left: 88.05%;
+  bottom: 44.5%;
+  top: 53.43%;
+}
+._00005 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 76.14%;
+  left: 20.92%;
+  width: 2.94%;
+  top: calc(50% - -39.94px);
+  height: 15.64px;
+}
+.line-25 {
+  opacity: 0.6;
+  width: 79.79%;
+  height: 0.08%;
+  position: absolute;
+  right: 1.53%;
+  left: 18.68%;
+  bottom: 42.57%;
+  top: 57.35%;
+  overflow: visible;
+}
+.alan-cain {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 62.86%;
+  left: 31.27%;
+  width: 5.87%;
+  top: calc(50% - -39.99px);
+  height: 15.59px;
+}
+._042-mylene-throughwa {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 43.77%;
+  left: 45.11%;
+  width: 11.12%;
+  top: calc(50% - -39.94px);
+  height: 15.64px;
+}
+._29-jul-2019 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 29.64%;
+  left: 62.53%;
+  width: 7.83%;
+  top: calc(50% - -40.2px);
+  height: 15.91px;
+}
+.watch {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.9;
+  position: absolute;
+  right: 16.91%;
+  left: 76.09%;
+  width: 6.99%;
+  top: calc(50% - -40.2px);
+  height: 15.91px;
+}
+.id-status {
+  width: 1149px;
+  height: 40.34px;
+  position: static;
+}
+.bg3 {
+  background: #fcfdfd;
+  border-radius: 14px 14px 0px 0px;
+  border-style: solid;
+  border-color: #d5d5d5;
+  border-width: 0.6px;
+  width: 79.79%;
+  height: 3.77%;
+  position: absolute;
+  right: 1.53%;
+  left: 18.68%;
+  bottom: 71.84%;
+  top: 24.39%;
+}
+.id {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-ExtraBold", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  opacity: 0.9;
+  position: absolute;
+  right: 78.1%;
+  left: 20.85%;
+  width: 1.05%;
+  top: calc(50% - 261.65px);
+  height: 15.64px;
+}
+.name {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-ExtraBold", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  opacity: 0.9;
+  position: absolute;
+  right: 61.67%;
+  left: 32.46%;
+  width: 5.87%;
+  top: calc(50% - 259.53px);
+  height: 14.85px;
+}
+.address {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-ExtraBold", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  opacity: 0.9;
+  position: absolute;
+  right: 43.21%;
+  left: 45.11%;
+  width: 11.68%;
+  top: calc(50% - 261.27px);
+  height: 14.85px;
+}
+.date {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-ExtraBold", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  opacity: 0.9;
+  position: absolute;
+  right: 31.53%;
+  left: 63.09%;
+  width: 5.38%;
+  top: calc(50% - 261.27px);
+  height: 15.91px;
+}
+.type {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-ExtraBold", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  opacity: 0.9;
+  position: absolute;
+  right: 19.92%;
+  left: 76.09%;
+  width: 3.99%;
+  top: calc(50% - 261.27px);
+  height: 14.85px;
+}
+.status {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-ExtraBold", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  opacity: 0.9;
+  position: absolute;
+  right: 3.84%;
+  left: 89.17%;
+  width: 6.99%;
+  top: calc(50% - 261.27px);
+  height: 14.85px;
+}
+.label-on-hold {
+  width: 6.46%;
+  height: 1.96%;
+  position: absolute;
+  right: 5.49%;
+  left: 88.06%;
+  bottom: 50.19%;
+  top: 47.85%;
+}
+.label-on-hold2 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle4 {
+  background: #ffa756;
+  border-radius: 4.5px;
+  opacity: 0.2;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.on-hold {
+  color: #ffa756;
+  text-align: center;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  position: absolute;
+  right: 23.66%;
+  left: 25.81%;
+  width: 50.54%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.filter {
+  position: absolute;
+  inset: 0;
+}
+.bg4 {
+  background: #f9f9fb;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: #d5d5d5;
+  border-width: 0.6px;
+  width: 78.33%;
+  height: 6.54%;
+  position: absolute;
+  right: 2.92%;
+  left: 18.75%;
+  bottom: 77.85%;
+  top: 15.61%;
+}
+.reset-filter {
+  width: 99.29px;
+  height: 19px;
+  position: static;
+}
+.reset-filter2 {
+  color: #ea0234;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: absolute;
+  right: 7.03%;
+  left: 86.07%;
+  width: 6.89%;
+  top: calc(50% - 341px);
+}
+.t-ype {
+  width: 202.71px;
+  height: 70px;
+  position: static;
+}
+.line2 {
+  opacity: 0.69;
+  width: 0.1%;
+  height: 6.54%;
+  position: absolute;
+  right: 35.95%;
+  left: 63.95%;
+  bottom: 77.85%;
+  top: 15.61%;
+  overflow: visible;
+}
+.ic-keyboard-arrow-down-48-px {
+  width: 2.3%;
+  height: 2.24%;
+  position: absolute;
+  right: 38.35%;
+  left: 59.35%;
+  bottom: 79.99%;
+  top: 17.77%;
+  overflow: visible;
+}
+.order-type {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  position: absolute;
+  right: 43.14%;
+  left: 49.97%;
+  width: 6.89%;
+  top: calc(50% - 342px);
+}
+.status2 {
+  width: 215.12px;
+  height: 70px;
+  position: static;
+}
+.line3 {
+  opacity: 0.69;
+  width: 0.1%;
+  height: 6.54%;
+  position: absolute;
+  right: 18.72%;
+  left: 81.19%;
+  bottom: 77.85%;
+  top: 15.61%;
+  overflow: visible;
+}
+.ic-keyboard-arrow-down-48-px2 {
+  width: 2.3%;
+  height: 2.24%;
+  position: absolute;
+  right: 21.11%;
+  left: 76.59%;
+  bottom: 79.99%;
+  top: 17.77%;
+  overflow: visible;
+}
+.order-status {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  position: absolute;
+  right: 25.71%;
+  left: 66.34%;
+  width: 7.95%;
+  top: calc(50% - 342px);
+}
+.date2 {
+  width: 143.41px;
+  height: 70px;
+  position: static;
+}
+.line4 {
+  opacity: 0.69;
+  width: 0.1%;
+  height: 6.54%;
+  position: absolute;
+  right: 52.33%;
+  left: 47.57%;
+  bottom: 77.85%;
+  top: 15.61%;
+  overflow: visible;
+}
+.ic-keyboard-arrow-down-48-px3 {
+  width: 2.3%;
+  height: 2.24%;
+  position: absolute;
+  right: 54.72%;
+  left: 42.98%;
+  bottom: 79.99%;
+  top: 17.77%;
+  overflow: visible;
+}
+.date3 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  position: absolute;
+  right: 59.32%;
+  left: 37.71%;
+  width: 2.97%;
+  top: calc(50% - 342px);
+}
+.filter2 {
+  width: 111.7px;
+  height: 70px;
+  position: static;
+}
+.line5 {
+  opacity: 0.69;
+  width: 0.1%;
+  height: 6.54%;
+  position: absolute;
+  right: 64.59%;
+  left: 35.32%;
+  bottom: 77.85%;
+  top: 15.61%;
+  overflow: visible;
+}
+.filter-by {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  position: absolute;
+  right: 67.17%;
+  left: 27.66%;
+  width: 5.17%;
+  top: calc(50% - 342px);
+}
+.filter-icon {
+  width: 0.1%;
+  height: 6.54%;
+  position: absolute;
+  right: 74.64%;
+  left: 25.26%;
+  bottom: 77.85%;
+  top: 15.61%;
+  overflow: visible;
+}
+.order-lists {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 32px;
+  letter-spacing: -0.11px;
+  font-weight: 700;
+  position: absolute;
+  right: 61.39%;
+  left: 18.75%;
+  width: 19.86%;
+  top: calc(50% - 435px);
+}
+.navigation-top-bar-1 {
+  width: 83.4%;
+  height: 6.54%;
+  position: absolute;
+  right: 0.14%;
+  left: 16.46%;
+  bottom: 93.08%;
+  top: 0.37%;
+}
+.navigation-top-bar-12 {
+  position: absolute;
+  inset: 0;
+}
+.top-bar-bg {
+  background: #ffffff;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.profile {
+  width: 169px;
+  height: 44px;
+  position: static;
+}
+.more {
+  width: 1.5%;
+  height: 25.71%;
+  position: absolute;
+  right: 2.58%;
+  left: 95.92%;
+  bottom: 37.14%;
+  top: 37.14%;
+  overflow: visible;
+}
+.jone-aly {
+  color: #404040;
+  text-align: left;
+  font-family: "NunitoSans-Bold", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  position: absolute;
+  right: 5.5%;
+  left: 88.68%;
+  width: 5.83%;
+  top: calc(50% - 19px);
+}
+.admin {
+  color: #565656;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  position: absolute;
+  right: 8.24%;
+  left: 88.68%;
+  width: 3.08%;
+  top: calc(50% - -3px);
+}
+.man-438081-960-720 {
+  width: 3.66%;
+  height: 62.86%;
+  position: absolute;
+  right: 12.99%;
+  left: 83.35%;
+  bottom: 18.57%;
+  top: 18.57%;
+  overflow: visible;
+}
+.english {
+  width: 62px;
+  height: 19px;
+  position: static;
+}
+.english2 {
+  color: #646464;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: absolute;
+  right: 19.32%;
+  left: 75.52%;
+  width: 5.16%;
+  top: calc(50% - 8px);
+}
+.icon {
+  width: 35px;
+  height: 35px;
+  position: static;
+}
+.notify-1 {
+  width: 35px;
+  height: 35px;
+  position: absolute;
+  left: 773px;
+  top: 18px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.search {
+  width: 388px;
+  height: 38px;
+  position: static;
+}
+.bg5 {
+  background: #f5f6fa;
+  border-radius: 19px;
+  border-style: solid;
+  border-color: #d5d5d5;
+  border-width: 0.6px;
+  width: 32.31%;
+  height: 54.29%;
+  position: absolute;
+  right: 61.2%;
+  left: 6.49%;
+  bottom: 22.86%;
+  top: 22.86%;
+}
+.search2 {
+  color: #202224;
+  text-align: center;
+  font-family: "NunitoSans-Regular", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  opacity: 0.5;
+  position: absolute;
+  right: 86.18%;
+  left: 10.24%;
+  width: 3.58%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.align-left-1 {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 12px;
+  top: 8px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.search-2-1 {
+  width: 21px;
+  height: 21px;
+  position: absolute;
+  left: 92px;
+  top: 26px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.group-1416 {
+  position: absolute;
+  inset: 0;
+}
+.bendera-1 {
+  width: 33px;
+  height: 34px;
+  position: absolute;
+  left: 844px;
+  top: 19px;
+  object-fit: cover;
+  aspect-ratio: 33/34;
+}
+.navigation-sidebar-menu-light {
+  position: absolute;
+  inset: 0;
+}
+.side-bar-bg {
+  background: #ffffff;
+  width: 16.67%;
+  height: 100%;
+  position: absolute;
+  right: 83.33%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.navigation-sidebar-item-light {
+  width: 16.67%;
+  height: 4.67%;
+  position: absolute;
+  right: 83.33%;
+  left: 0%;
+  bottom: 8.5%;
+  top: 86.82%;
+}
+.products {
+  position: absolute;
+  inset: 0;
+}
+.hide-bg {
+  background: #ffffff;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.products2 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+  position: absolute;
+  right: 47.92%;
+  left: 32.5%;
+  width: 19.58%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.div {
+  color: #202224;
+  text-align: center;
+  font-family: "LineAwesome-Medium", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  position: absolute;
+  right: 74.17%;
+  left: 16.67%;
+  width: 9.17%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.navigation-sidebar-item-light2 {
+  width: 16.67%;
+  height: 4.67%;
+  position: absolute;
+  right: 83.33%;
+  left: 0%;
+  bottom: 13.18%;
+  top: 82.15%;
+}
+.products3 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+  position: absolute;
+  right: 44.58%;
+  left: 32.5%;
+  width: 22.92%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.divider {
+  width: 16.67%;
+  height: 0.09%;
+  position: absolute;
+  right: 83.33%;
+  left: 0%;
+  bottom: 19.35%;
+  top: 80.56%;
+  overflow: visible;
+}
+.divider2 {
+  width: 16.67%;
+  height: 0.09%;
+  position: absolute;
+  right: 83.33%;
+  left: 0%;
+  bottom: 62.8%;
+  top: 37.1%;
+  overflow: visible;
+}
+.navigation-sidebar-item-light3 {
+  width: 16.67%;
+  height: 4.67%;
+  position: absolute;
+  right: 83.4%;
+  left: -0.07%;
+  bottom: 60.47%;
+  top: 34.86%;
+}
+.products4 {
+  color: #202224;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+  position: absolute;
+  right: 28.75%;
+  left: 32.5%;
+  width: 38.75%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.database-1 {
+  width: 29px;
+  height: 29px;
+  position: absolute;
+  left: 37px;
+  top: 11px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.navigation-sidebar-item-light4 {
+  width: 16.67%;
+  height: 4.67%;
+  position: absolute;
+  right: 83.33%;
+  left: 0%;
+  bottom: 65.98%;
+  top: 29.35%;
+}
+.hide-bg-hide-bg-copy-mask {
+  width: 240px;
+  height: 50px;
+  position: static;
+}
+.mask {
+  background: #ffffff;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.mask2 {
+  background: #ffffff;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+}
+.hide-bg2 {
+  background: #4880ff;
+  border-radius: 6px;
+  width: 80%;
+  height: 100%;
+  position: absolute;
+  right: 10%;
+  left: 10%;
+  bottom: 0%;
+  top: 0%;
+  box-shadow: 0px 12px 84px 0px rgba(83, 83, 83, 0.21);
+}
+.hide-bg-copy {
+  background: #4880ff;
+  border-radius: 4px;
+  width: 3.75%;
+  height: 100%;
+  position: absolute;
+  right: 98.33%;
+  left: -2.08%;
+  bottom: 0%;
+  top: 0%;
+  box-shadow: 0px 12px 84px 0px rgba(83, 83, 83, 0.21);
+}
+.products5 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "NunitoSans-SemiBold", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+  position: absolute;
+  right: 36.67%;
+  left: 32.5%;
+  width: 30.83%;
+  top: 50%;
+  translate: 0 -50%;
+}
+.todo-list-1 {
+  width: 27px;
+  height: 27px;
+  position: absolute;
+  left: 40px;
+  top: 12px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.filter-1 {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 294px;
+  top: 178px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.cinohong-logo-removebg-preview-1 {
+  width: 302px;
+  height: 215px;
+  position: absolute;
+  left: -29px;
+  top: 15px;
+  object-fit: cover;
+  aspect-ratio: 302/215;
+}
